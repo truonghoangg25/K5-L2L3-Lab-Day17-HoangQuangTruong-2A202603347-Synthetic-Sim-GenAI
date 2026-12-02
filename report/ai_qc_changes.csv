@@ -1,0 +1,27 @@
+image,original_box_index,label,action,reason
+g1_02.png,2,person,remove,duplicate or visually unsupported detection
+g1_02.png,3,person,remove,duplicate or visually unsupported detection
+g1_03.png,0,bus,occluded=1,visible overlap in preview
+g2_02.png,0,car,occluded=1,visible overlap in preview
+g2_02.png,1,person,occluded=1,visible overlap in preview
+g2_02.png,2,car,remove,duplicate or visually unsupported detection
+g2_05.png,0,car,occluded=1,visible overlap in preview
+g3_01.png,1,car,occluded=1,visible overlap in preview
+g3_01.png,2,car,occluded=1,visible overlap in preview
+g3_03.png,8,car,remove,duplicate or visually unsupported detection
+g3_04.png,6,car,remove,duplicate or visually unsupported detection
+g5_01.png,35,car,remove,duplicate or visually unsupported detection
+g5_01.png,36,car,remove,duplicate or visually unsupported detection
+g5_01.png,43,car,remove,duplicate or visually unsupported detection
+g5_03.png,18,car,remove,duplicate or visually unsupported detection
+g5_03.png,21,car,remove,duplicate or visually unsupported detection
+g5_03.png,32,car,remove,duplicate or visually unsupported detection
+g5_03.png,42,car,remove,duplicate or visually unsupported detection
+g5_03.png,44,car,remove,duplicate or visually unsupported detection
+g5_05.png,37,car,remove,duplicate or visually unsupported detection
+g5_01.png,32,car,remove,cross-class duplicate; visual crop supports bus
+g5_01.png,35,car,remove,cross-class duplicate; visual crop supports bus
+g5_02.png,18,bus,remove,cross-class duplicate; visual crop supports car
+g5_02.png,23,car,remove,cross-class duplicate; visual crop supports bus
+g5_04.png,12,bus,remove,cross-class duplicate; visual crop supports car
+g5_04.png,20,bus,remove,cross-class duplicate; visual crop supports car
